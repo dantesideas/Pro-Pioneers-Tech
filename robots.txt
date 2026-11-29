@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dantesideas.github.io/pro-pioneers-tech/sitemap.xml
+Sitemap: https://dantesideas.github.io/Pro-Pioneers-Tech/sitemap.xml
